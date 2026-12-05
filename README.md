@@ -65,16 +65,16 @@ Does Trackr actually find the right habit? [`eval/run_eval.py`](eval/run_eval.py
 
 **What this shows:** both models always find a real pattern, but they **over-call patterns that aren't there**: 6 or 7 false alarms in 10 controls. In a health app, a false "your headaches come from screen time" is the failure that matters most. Prompt v2 adds an explicit decision rule to target it (`--prompt v2`).
 
-### Prompt v2: fixing false alarms (gpt-oss-120b)
+### Prompt v2: fixing false alarms
 
-| Metric | v1 | v2 |
-|---|---:|---:|
-| Controls correctly `none` | 4/10 | **6/7** |
-| False-positive rate on controls | 60% | **14%** |
-| Planted habit found | 30/30 | **29/29** |
-| Accuracy | 85.0% (34/40) | **97.2% (35/36)** |
+| Model · prompt | Accuracy | Planted habit found | Controls correctly `none` | False-positive rate |
+|---|---:|---:|---:|---:|
+| gpt-oss-120b · v1 | 85.0% (34/40) | 30/30 | 4/10 | 60% |
+| gpt-oss-120b · v2 | **97.2% (35/36 answered)** | 29/29 | 6/7 | **14%** |
+| gpt-oss-20b · v1 | 82.5% (33/40) | 30/30 | 3/10 | 70% |
+| gpt-oss-20b · v2 | **92.5% (37/40)** | 28/30 | **9/10** | **10%** |
 
-v2 cases 37 to 40 hit the free-tier daily token limit, so the table scores the 36 answered cases (the raw file counts the 4 errors as wrong, giving 87.5%). All 36 answers were valid JSON. v2 results for gpt-oss-20b are being added.
+**The decision rule cut false alarms sharply for both models** (60% → 14% for 120b, 70% → 10% for 20b) while still finding nearly every real pattern. A few v2 calls hit Groq's free-tier daily token limit: 4 for 120b (cases 37 to 40, left out of its row above) and 1 for 20b (counted as wrong). The raw summary files score errors as wrong.
 
 Raw predictions and the generated cases are in [`eval/results/`](eval/results/). Latency isn't reported because Groq's free-tier rate limit dominated it.
 
