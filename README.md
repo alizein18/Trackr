@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-gpt--oss--120b-F55036)
-![Eval](https://img.shields.io/badge/eval-40%20cases%20%C2%B7%2085%25-2ea44f)
+![Eval](https://img.shields.io/badge/eval-v2%2097%25%20%C2%B7%20FP%2060%25%E2%86%9214%25-2ea44f)
 ![pandas](https://img.shields.io/badge/pandas-charts-150458?logo=pandas&logoColor=white)
 
 ### 👉 [Try the live demo](https://trackr-yourhealthagent.streamlit.app)
@@ -64,6 +64,17 @@ Does Trackr actually find the right habit? [`eval/run_eval.py`](eval/run_eval.py
 | openai/gpt-oss-20b | 82.5% | 30/30 | 3/10 | 100% |
 
 **What this shows:** both models always find a real pattern, but they **over-call patterns that aren't there**: 6 or 7 false alarms in 10 controls. In a health app, a false "your headaches come from screen time" is the failure that matters most. Prompt v2 adds an explicit decision rule to target it (`--prompt v2`).
+
+### Prompt v2: fixing false alarms (gpt-oss-120b)
+
+| Metric | v1 | v2 |
+|---|---:|---:|
+| Controls correctly `none` | 4/10 | **6/7** |
+| False-positive rate on controls | 60% | **14%** |
+| Planted habit found | 30/30 | **29/29** |
+| Accuracy | 85.0% (34/40) | **97.2% (35/36)** |
+
+v2 cases 37 to 40 hit the free-tier daily token limit, so the table scores the 36 answered cases (the raw file counts the 4 errors as wrong, giving 87.5%). All 36 answers were valid JSON. v2 results for gpt-oss-20b are being added.
 
 Raw predictions and the generated cases are in [`eval/results/`](eval/results/). Latency isn't reported because Groq's free-tier rate limit dominated it.
 
