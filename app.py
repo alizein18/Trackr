@@ -50,7 +50,7 @@ def get_pattern_report(username):
         return "⚠️ Log at least 2 entries to unlock pattern detection."
     log_summary = json.dumps(logs, indent=2)
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": f"""You are a health pattern analyst.
 Here are a user's symptom and habit logs:
 {log_summary}
@@ -70,7 +70,7 @@ def get_weekly_report(username):
         return "⚠️ No entries found in the past 7 days. Start logging to get your weekly report!"
     log_summary = json.dumps(weekly_logs, indent=2)
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": f"""You are a health coach generating a weekly wellness report.
 Here are the user's logs from the past 7 days:
 {log_summary}
@@ -219,7 +219,7 @@ with tab1:
                 st.session_state.question_count += 1
 
             response = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=st.session_state.messages
             )
             reply = response.choices[0].message.content
