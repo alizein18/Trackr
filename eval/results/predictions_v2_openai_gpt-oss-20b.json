@@ -1,0 +1,362 @@
+[
+ {
+  "id": "case_01",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.23,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise was absent on all symptom days and present on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_02",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 4.95,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is consistently lower on fatigue days and higher on symptom-free days.\"}"
+ },
+ {
+  "id": "case_03",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.61,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit consistently worse on symptom days and normal on symptom-free days.\"}"
+ },
+ {
+  "id": "case_04",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.25,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No habit is consistently worse on every symptom day and normal on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_05",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.37,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is consistently low on all symptom days and high on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_06",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.53,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is consistently high on all symptom days and low on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_07",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 9.57,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress levels were high on all symptom days and low on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_08",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 21.61,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user never exercised on any day with fatigue, but exercised every day without symptoms.\"}"
+ },
+ {
+  "id": "case_09",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.83,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is consistently low on every fatigue day and high on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_10",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.22,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"The user skipped a meal on every day with stomach ache and never skipped a meal on symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_11",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.52,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"High stress levels coincide with all fatigue days while remaining low on symptom-free days.\"}"
+ },
+ {
+  "id": "case_12",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.99,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is consistently high on symptom days and low on symptom-free days.\"}"
+ },
+ {
+  "id": "case_13",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 19.37,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No habit is consistently worse on all symptom days and normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_14",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.28,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours are consistently lower on all symptom days and within normal range on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_15",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 18.29,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"All symptom days had meals skipped while all symptom-free days had no meals skipped.\"}"
+ },
+ {
+  "id": "case_16",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.77,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Meals were skipped on every nausea day and never skipped on symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_17",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 17.2,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours were below normal on every symptom day and normal on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_18",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.47,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise is absent on all symptom days and present on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_19",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.59,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Meals skipped on all symptom days and none on symptom-free days.\"}"
+ },
+ {
+  "id": "case_20",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 20.79,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit is consistently worse on all symptom days and normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_21",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 9.65,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit consistently worse on all headache days and normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_22",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 17.83,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is consistently high on every dizziness day and low on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_23",
+  "expected": "meals",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 29.05,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress levels were consistently higher on all symptom days and lower on symptom-free days.\"}"
+ },
+ {
+  "id": "case_24",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 6.26,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is consistently high on all symptom days and low on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_25",
+  "expected": "none",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 12.5,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise is present on every symptom day and absent on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_26",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.92,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit consistently worse on symptom days and normal on symptom-free days.\"}"
+ },
+ {
+  "id": "case_27",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.82,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake was low on every symptom day and normal on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_28",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.11,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise is absent on every headache day and present on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_29",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.56,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is consistently higher on all symptom days and lower on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_30",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 23.08,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours are consistently lower on all fatigue days and within normal range on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_31",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 6.26,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise was absent on every symptom day and present on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_32",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 15.43,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is consistently high on all fatigue days and low on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_33",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.4,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress levels were consistently high on all symptom days and low on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_34",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.12,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time was consistently high on all symptom days and low on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_35",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.71,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours were consistently below 6 on all nausea days and above 6 on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_36",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.3,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours were consistently lower on symptom days and higher on symptom-free days.\"}"
+ },
+ {
+  "id": "case_37",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.91,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit consistently worsens on every symptom day while remaining normal on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_38",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.19,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No habit is consistently worse on all symptom days and normal on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_39",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.42,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No habit is consistently worse on all symptom days and normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_40",
+  "expected": "water",
+  "predicted": "",
+  "valid_json": false,
+  "correct": false,
+  "latency_s": 0,
+  "raw": "ERROR: rate limit (429)"
+ }
+]

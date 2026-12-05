@@ -1,0 +1,40 @@
+{
+ "seed": 7,
+ "prompt": "v2",
+ "models": {
+  "openai/gpt-oss-120b": {
+   "n": 40,
+   "accuracy_pct": 87.5,
+   "planted_recall_pct": 96.7,
+   "control_correct_none_pct": 60.0,
+   "valid_json_pct": 90.0,
+   "median_latency_s": 13.35,
+   "per_habit_correct": {
+    "sleep": "5/5",
+    "water": "4/5",
+    "meals": "5/5",
+    "screen": "5/5",
+    "exercise": "5/5",
+    "stress": "5/5",
+    "none": "6/10"
+   }
+  },
+  "openai/gpt-oss-20b": {
+   "n": 40,
+   "accuracy_pct": 92.5,
+   "planted_recall_pct": 93.3,
+   "control_correct_none_pct": 90.0,
+   "valid_json_pct": 97.5,
+   "median_latency_s": 13.91,
+   "per_habit_correct": {
+    "sleep": "5/5",
+    "water": "4/5",
+    "meals": "4/5",
+    "screen": "5/5",
+    "exercise": "5/5",
+    "stress": "5/5",
+    "none": "9/10"
+   }
+  }
+ }
+}

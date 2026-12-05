@@ -1,0 +1,5082 @@
+[
+ {
+  "expected": "exercise",
+  "symptom": "dizziness",
+  "logs": [
+   {
+    "date": "2026-07-30",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-31",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-01",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-03",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-04",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-08-05",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-06",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   }
+  ],
+  "id": "case_01"
+ },
+ {
+  "expected": "water",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_02"
+ },
+ {
+  "expected": "none",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-29",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-30",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-31",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-01",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-02",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-03",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-04",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_03"
+ },
+ {
+  "expected": "none",
+  "symptom": "headache",
+  "logs": [
+   {
+    "date": "2026-07-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-04",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-06",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_04"
+ },
+ {
+  "expected": "water",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-06-10",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-11",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-12",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-13",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-14",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-16",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-17",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_05"
+ },
+ {
+  "expected": "screen",
+  "symptom": "dizziness",
+  "logs": [
+   {
+    "date": "2026-06-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_06"
+ },
+ {
+  "expected": "stress",
+  "symptom": "dizziness",
+  "logs": [
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-16",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   }
+  ],
+  "id": "case_07"
+ },
+ {
+  "expected": "exercise",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-29",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_08"
+ },
+ {
+  "expected": "water",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-16",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-17",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_09"
+ },
+ {
+  "expected": "meals",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-06-12",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-13",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-14",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-16",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-17",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   }
+  ],
+  "id": "case_10"
+ },
+ {
+  "expected": "stress",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-12",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-13",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-14",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 10,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-16",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-17",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   }
+  ],
+  "id": "case_11"
+ },
+ {
+  "expected": "screen",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 10,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_12"
+ },
+ {
+  "expected": "none",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-06-19",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   }
+  ],
+  "id": "case_13"
+ },
+ {
+  "expected": "sleep",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-07-18",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-27",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_14"
+ },
+ {
+  "expected": "meals",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-07-04",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-05",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_15"
+ },
+ {
+  "expected": "meals",
+  "symptom": "nausea",
+  "logs": [
+   {
+    "date": "2026-06-16",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-17",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_16"
+ },
+ {
+  "expected": "sleep",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-07-15",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-16",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-17",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_17"
+ },
+ {
+  "expected": "exercise",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-07-17",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   }
+  ],
+  "id": "case_18"
+ },
+ {
+  "expected": "meals",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-06-04",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-06",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-09",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-10",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-11",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-12",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-13",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   }
+  ],
+  "id": "case_19"
+ },
+ {
+  "expected": "none",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-07-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-27",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-28",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-29",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_20"
+ },
+ {
+  "expected": "none",
+  "symptom": "headache",
+  "logs": [
+   {
+    "date": "2026-06-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-04",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-06",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-08",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-09",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-10",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-11",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_21"
+ },
+ {
+  "expected": "stress",
+  "symptom": "dizziness",
+  "logs": [
+   {
+    "date": "2026-06-30",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-04",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-05",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_22"
+ },
+ {
+  "expected": "meals",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-19",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 1,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_23"
+ },
+ {
+  "expected": "screen",
+  "symptom": "nausea",
+  "logs": [
+   {
+    "date": "2026-07-18",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-27",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_24"
+ },
+ {
+  "expected": "none",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-22",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-27",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-29",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-30",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-31",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_25"
+ },
+ {
+  "expected": "none",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-28",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-30",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-31",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-01",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-02",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-04",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-05",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_26"
+ },
+ {
+  "expected": "water",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-06-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-02",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-04",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_27"
+ },
+ {
+  "expected": "exercise",
+  "symptom": "headache",
+  "logs": [
+   {
+    "date": "2026-06-01",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-03",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-04",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-05",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-09",
+    "symptom": "headache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-10",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_28"
+ },
+ {
+  "expected": "screen",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-06-01",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-02",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-04",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-07",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-10",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_29"
+ },
+ {
+  "expected": "sleep",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-21",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   }
+  ],
+  "id": "case_30"
+ },
+ {
+  "expected": "exercise",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-13",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-16",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-17",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-18",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_31"
+ },
+ {
+  "expected": "stress",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-16",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_32"
+ },
+ {
+  "expected": "stress",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-07-30",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-31",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-08-01",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-08-02",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-08-04",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-08-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-08-06",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-08-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-08-08",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_33"
+ },
+ {
+  "expected": "screen",
+  "symptom": "dizziness",
+  "logs": [
+   {
+    "date": "2026-07-21",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-22",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 11,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-23",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-24",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-25",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-26",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-28",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-29",
+    "symptom": "dizziness",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-30",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_34"
+ },
+ {
+  "expected": "sleep",
+  "symptom": "nausea",
+  "logs": [
+   {
+    "date": "2026-06-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-02",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-04",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 3,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   }
+  ],
+  "id": "case_35"
+ },
+ {
+  "expected": "sleep",
+  "symptom": "nausea",
+  "logs": [
+   {
+    "date": "2026-07-11",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 9,
+     "exercised": "yes, football",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-12",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-13",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-14",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-15",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-16",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "no",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-17",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 9,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-18",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-19",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 12,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-20",
+    "symptom": "nausea",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_36"
+ },
+ {
+  "expected": "none",
+  "symptom": "fatigue",
+  "logs": [
+   {
+    "date": "2026-06-19",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-20",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-21",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 12,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-22",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-23",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 10,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 3,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 9,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "fatigue",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   }
+  ],
+  "id": "case_37"
+ },
+ {
+  "expected": "none",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-07-02",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-03",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-04",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-07-05",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-07-06",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 2,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-07-10",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-11",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 10
+    }
+   }
+  ],
+  "id": "case_38"
+ },
+ {
+  "expected": "none",
+  "symptom": "stomach ache",
+  "logs": [
+   {
+    "date": "2026-06-23",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-24",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-25",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8,
+     "water_glasses": 7,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-26",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, football",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-27",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 2,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 11,
+     "exercised": "yes, gym",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-28",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 8,
+     "meals_skipped": "lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, football",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-29",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-30",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 7.5,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 9,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-01",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 7,
+     "meals_skipped": "breakfast and lunch",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-07-02",
+    "symptom": "stomach ache",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   }
+  ],
+  "id": "case_39"
+ },
+ {
+  "expected": "water",
+  "symptom": "trouble focusing",
+  "logs": [
+   {
+    "date": "2026-06-04",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 2,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-05",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 9,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 12,
+     "exercised": "yes, gym",
+     "stress_level": 10
+    }
+   },
+   {
+    "date": "2026-06-06",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 10,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-07",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4.5,
+     "water_glasses": 1,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-08",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "none",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   },
+   {
+    "date": "2026-06-09",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5.5,
+     "water_glasses": 7,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, gym",
+     "stress_level": 8
+    }
+   },
+   {
+    "date": "2026-06-10",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 8,
+     "meals_skipped": "none",
+     "screen_time_hours": 11,
+     "exercised": "no",
+     "stress_level": 4
+    }
+   },
+   {
+    "date": "2026-06-11",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 4,
+     "water_glasses": 3,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "yes, 30 min walk",
+     "stress_level": 9
+    }
+   },
+   {
+    "date": "2026-06-12",
+    "symptom": "trouble focusing",
+    "habits": {
+     "sleep_hours": 8.5,
+     "water_glasses": 2,
+     "meals_skipped": "none",
+     "screen_time_hours": 3,
+     "exercised": "no",
+     "stress_level": 2
+    }
+   },
+   {
+    "date": "2026-06-13",
+    "symptom": "none",
+    "habits": {
+     "sleep_hours": 5,
+     "water_glasses": 10,
+     "meals_skipped": "breakfast",
+     "screen_time_hours": 4,
+     "exercised": "no",
+     "stress_level": 3
+    }
+   }
+  ],
+  "id": "case_40"
+ }
+]
