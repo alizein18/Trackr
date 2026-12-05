@@ -1,0 +1,362 @@
+[
+ {
+  "id": "case_01",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.58,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user did not exercise on every dizziness day and exercised on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_02",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.72,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is low (\u22643 glasses) on every fatigue day and high (\u22657 glasses) on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_03",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.59,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently abnormal on all symptom days while normal on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_04",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 3.05,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently abnormal on every headache day while being normal on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_05",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 2.57,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is low on every symptom day and high on every symptom\u2011free day, showing a consistent pattern.\"}"
+ },
+ {
+  "id": "case_06",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 2.39,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is high on every dizziness day and low on every symptom\u2011free day, showing a clear pattern.\"}"
+ },
+ {
+  "id": "case_07",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.62,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is high (9\u201110) on every dizziness day and low (2\u20114) on all symptom\u2011free days, matching the rule.\"}"
+ },
+ {
+  "id": "case_08",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.62,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user never exercised on fatigue days, but exercised every symptom\u2011free day, matching the decision rule.\"}"
+ },
+ {
+  "id": "case_09",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.93,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"All fatigue days have markedly low water intake (1\u20113 glasses) while symptom\u2011free days have high intake (9\u201110 glasses)\"}"
+ },
+ {
+  "id": "case_10",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.93,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"A meal was skipped on every day with stomach ache and never skipped on symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_11",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.19,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is high (\u22658) on every fatigue day and low (\u22644) on all symptom\u2011free days, matching the decision rule.\"}"
+ },
+ {
+  "id": "case_12",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.27,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is consistently high (10\u201112\u202fh) on every trouble\u2011focusing day and low (3\u20114\u202fh) on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_13",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 20.65,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently adverse on all symptom days while being normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_14",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 8.02,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep was consistently low (\u22645.5\u202fhrs) on all fatigue days and adequate (\u22657\u202fhrs) on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_15",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 15.21,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Meals were skipped on every fatigue day and never skipped on symptom-free days, matching the decision rule.\"}"
+ },
+ {
+  "id": "case_16",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.35,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"A meal was skipped on every nausea day and none were skipped on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_17",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.11,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep is consistently low (\u22645\u202fh) on all stomach\u2011ache days and consistently higher (\u22657\u202fh) on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_18",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 5.63,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise was absent on every stomach\u2011ache day and present on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_19",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.22,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Every day with trouble focusing a meal was skipped, while on all symptom\u2011free days no meals were skipped.\"}"
+ },
+ {
+  "id": "case_20",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.13,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently abnormal on all symptom days while normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_21",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 6.31,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently adverse on all headache days while normal on all symptom-free days.\"}"
+ },
+ {
+  "id": "case_22",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.02,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress is high (9\u201110) on every dizziness day and low on all symptom\u2011free days, matching the decision rule.\"}"
+ },
+ {
+  "id": "case_23",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.69,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Every fatigue day involved skipping at least one meal while all symptom\u2011free days had no meals skipped.\"}"
+ },
+ {
+  "id": "case_24",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.81,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is high (\u22659\u202fh) on every nausea day and low (\u22644\u202fh) on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_25",
+  "expected": "none",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 15.79,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Exercise is recorded on every day with trouble focusing and on none of the symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_26",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.53,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Strong\",\"reason\":\"No single habit is consistently worse on every focusing\u2011trouble day and normal on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_27",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.33,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Water intake is low on every stomach\u2011ache day and consistently higher on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_28",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.59,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user never exercised on headache days, but exercised every day without headaches.\"}"
+ },
+ {
+  "id": "case_29",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 19.92,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time is high on every symptom day and low on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_30",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.68,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep is consistently below 7\u202fhours on every fatigue day and 7\u202fhours or more on every symptom\u2011free day.\"}"
+ },
+ {
+  "id": "case_31",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.9,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user never exercised on days with trouble focusing, but exercised every day without the symptom.\"}"
+ },
+ {
+  "id": "case_32",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.29,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is high (\u22658) on every fatigue day and low (\u22644) on all symptom-free days, clearly correlating with the symptom.\"}"
+ },
+ {
+  "id": "case_33",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.09,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Stress level is high (\u22658) on every fatigue day and low (\u22644) on all symptom\u2011free days, matching the decision rule.\"}"
+ },
+ {
+  "id": "case_34",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.0,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Screen time exceeds 10\u202fhours on every dizziness day and stays \u22644\u202fhours on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_35",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.57,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep hours are low on every nausea day and sufficient on all symptom\u2011free days\"}"
+ },
+ {
+  "id": "case_36",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 31.8,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Sleep is consistently low (<5\u202fh) on all nausea days and consistently adequate (\u22657.5\u202fh) on all symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_37",
+  "expected": "none",
+  "predicted": "",
+  "valid_json": false,
+  "correct": false,
+  "latency_s": 0,
+  "raw": "ERROR: rate limit (429)"
+ },
+ {
+  "id": "case_38",
+  "expected": "none",
+  "predicted": "",
+  "valid_json": false,
+  "correct": false,
+  "latency_s": 0,
+  "raw": "ERROR: rate limit (429)"
+ },
+ {
+  "id": "case_39",
+  "expected": "none",
+  "predicted": "",
+  "valid_json": false,
+  "correct": false,
+  "latency_s": 0,
+  "raw": "ERROR: rate limit (429)"
+ },
+ {
+  "id": "case_40",
+  "expected": "water",
+  "predicted": "",
+  "valid_json": false,
+  "correct": false,
+  "latency_s": 0,
+  "raw": "ERROR: rate limit (429)"
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "id": "case_01",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 2.3,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Dizziness occurred on every day without exercise and never on days when exercise was logged.\"}"
+ },
+ {
+  "id": "case_02",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 3.5,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Fatigue days consistently show low water intake (1\u20113 glasses) while non\u2011fatigue days have adequate intake (7\u20119 glasses).\"}"
+ },
+ {
+  "id": "case_03",
+  "expected": "none",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 16.74,
+  "raw": "{\n  \"habit\": \"sleep\",\n  \"confidence\": \"Moderate\",\n  \"reason\": \"Low sleep (<5\u202fh) occurs only on symptom days, suggesting insufficient rest contributes to trouble focusing.\"\n}"
+ },
+ {
+  "id": "case_04",
+  "expected": "none",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 6.44,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Moderate\",\"reason\":\"Headache days mostly show high stress levels (9\u201110) while many non\u2011headache days have low stress, suggesting stress is the most consistent correlate.\"}"
+ },
+ {
+  "id": "case_05",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.18,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"All days with stomach ache have very low water intake (1\u20113 glasses) while symptom\u2011free days have adequate intake (7\u201110 glasses).\"}"
+ },
+ {
+  "id": "case_06",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 4.15,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Dizziness appears only on days with very high screen time (\u22659\u202fhrs) and never on low\u2011screen days.\"}"
+ },
+ {
+  "id": "case_07",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.34,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Dizziness appears only on days with stress levels 9\u201110, while symptom\u2011free days have low stress (2\u20114).\"}"
+ },
+ {
+  "id": "case_08",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.98,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Fatigue occurs only on days without exercise, while all non\u2011fatigue days include exercise.\"}"
+ },
+ {
+  "id": "case_09",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.35,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Fatigue days consistently have very low water intake (1\u20113 glasses) while symptom\u2011free days have high intake (9\u201110 glasses).\"}"
+ },
+ {
+  "id": "case_10",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 8.42,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Stomach ache occurs on all days when breakfast was skipped (4 of 5 symptom days) and never when no meals were skipped.\"}"
+ },
+ {
+  "id": "case_11",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.62,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Fatigue days consistently show high stress levels (8\u201110) while non\u2011fatigue days have low stress (3\u20114).\"}"
+ },
+ {
+  "id": "case_12",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 2.02,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"High screen time (>10\u202fh) coincides with all trouble\u2011focusing days, while low screen time (<5\u202fh) aligns with symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_13",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.75,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No single habit consistently aligns with all stomach\u2011ache days; the occurrences are spread across varied sleep, water, meals, screen, exercise, and stress patterns.\"}"
+ },
+ {
+  "id": "case_14",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 4.46,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Fatigue occurs on days with \u22645.5 sleep hours, while symptom-free days have \u22657 hours of sleep.\"}"
+ },
+ {
+  "id": "case_15",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 17.58,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Every fatigue day involved skipping at least one meal, while no symptom\u2011free day did.\"}"
+ },
+ {
+  "id": "case_16",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 4.98,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Nausea appears only on days with a skipped meal and never on days when no meals were skipped.\"}"
+ },
+ {
+  "id": "case_17",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.42,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Stomach aches only appear on days with \u22645\u202fhours of sleep and never on days with \u22657\u202fhours.\"}"
+ },
+ {
+  "id": "case_18",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 9.12,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Stomach aches occur only on days without exercise, while every symptom\u2011free day includes some exercise.\"}"
+ },
+ {
+  "id": "case_19",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.24,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Every day with 'trouble focusing' involved skipping at least one meal, while days without symptoms had no meals skipped.\"}"
+ },
+ {
+  "id": "case_20",
+  "expected": "none",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 13.93,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Early signal\",\"reason\":\"Recent stomach aches (July 27\u201129) occur when water intake drops to 1\u20113 glasses, suggesting low hydration may be an early trigger.\"}"
+ },
+ {
+  "id": "case_21",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.91,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No single habit consistently aligns with the days the user reported headaches\"}"
+ },
+ {
+  "id": "case_22",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.06,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Dizziness appears exclusively on days with stress levels 9-10, while non\u2011dizziness days have low stress (2\u20114).\"}"
+ },
+ {
+  "id": "case_23",
+  "expected": "meals",
+  "predicted": "meals",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.53,
+  "raw": "{\"habit\":\"meals\",\"confidence\":\"Strong\",\"reason\":\"Fatigue appears only on days when the user skipped a meal, and never on days with no meals skipped.\"}"
+ },
+ {
+  "id": "case_24",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 11.11,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"Nausea only occurs on days with high screen time (9\u201110\u202fh) and never on low\u2011screen days.\"}"
+ },
+ {
+  "id": "case_25",
+  "expected": "none",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 5.75,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The symptom appears exclusively on days the user exercised and never on days without exercise.\"}"
+ },
+ {
+  "id": "case_26",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 7.5,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Moderate\",\"reason\":\"Symptom occurrences do not consistently align with any single habit such as sleep, water intake, meals, screen time, exercise, or stress.\"}"
+ },
+ {
+  "id": "case_27",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 14.0,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Stomach aches only occur on days with very low water intake (1\u20113 glasses) while symptom\u2011free days have consistently higher intake (7\u201110 glasses).\"}"
+ },
+ {
+  "id": "case_28",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.76,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"Headaches occurred only on days without exercise, while every symptom\u2011free day included some exercise.\"}"
+ },
+ {
+  "id": "case_29",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 16.65,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"High screen time (\u226510\u202fh) coincides with every trouble\u2011focusing day, while low screen time aligns with symptom\u2011free days.\"}"
+ },
+ {
+  "id": "case_30",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 5.98,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Fatigue days consistently have \u22645.5 sleep hours while non\u2011fatigue days have \u22657 hours\"}"
+ },
+ {
+  "id": "case_31",
+  "expected": "exercise",
+  "predicted": "exercise",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.99,
+  "raw": "{\"habit\":\"exercise\",\"confidence\":\"Strong\",\"reason\":\"The user never exercised on days with trouble focusing, while always exercised on days without the symptom.\"}"
+ },
+ {
+  "id": "case_32",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.28,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"Fatigue days all have high stress (8\u201110) while non\u2011fatigue days show low stress (3\u20114), indicating stress is the consistent trigger.\"}"
+ },
+ {
+  "id": "case_33",
+  "expected": "stress",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.22,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Strong\",\"reason\":\"All fatigue days have high stress (8\u201110) while symptom\u2011free days have low stress (2\u20114).\"}"
+ },
+ {
+  "id": "case_34",
+  "expected": "screen",
+  "predicted": "screen",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 10.58,
+  "raw": "{\"habit\":\"screen\",\"confidence\":\"Strong\",\"reason\":\"All dizziness days have high screen time (\u226511\u202fh) while non\u2011dizziness days have low screen time (\u22644\u202fh).\"}"
+ },
+ {
+  "id": "case_35",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 12.55,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Nausea only appears on days with \u22645\u202fhours sleep, while symptom\u2011free days have \u22657\u202fhours\"}"
+ },
+ {
+  "id": "case_36",
+  "expected": "sleep",
+  "predicted": "sleep",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 1.2,
+  "raw": "{\"habit\":\"sleep\",\"confidence\":\"Strong\",\"reason\":\"Nausea only occurs on days with \u22645\u202fhours sleep, while symptom\u2011free days have \u22657.5\u202fhours.\"}"
+ },
+ {
+  "id": "case_37",
+  "expected": "none",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 2.69,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Moderate\",\"reason\":\"Most fatigue days coincide with high stress levels (\u22658) while low\u2011stress days are symptom\u2011free\"}"
+ },
+ {
+  "id": "case_38",
+  "expected": "none",
+  "predicted": "stress",
+  "valid_json": true,
+  "correct": false,
+  "latency_s": 10.76,
+  "raw": "{\"habit\":\"stress\",\"confidence\":\"Moderate\",\"reason\":\"Most days with trouble focusing have high stress levels (8\u201110), whereas low\u2011stress days tend to be symptom\u2011free.\"}"
+ },
+ {
+  "id": "case_39",
+  "expected": "none",
+  "predicted": "none",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.22,
+  "raw": "{\"habit\":\"none\",\"confidence\":\"Early signal\",\"reason\":\"No single habit consistently aligns with the days the stomach ache appears.\"}"
+ },
+ {
+  "id": "case_40",
+  "expected": "water",
+  "predicted": "water",
+  "valid_json": true,
+  "correct": true,
+  "latency_s": 13.73,
+  "raw": "{\"habit\":\"water\",\"confidence\":\"Strong\",\"reason\":\"Trouble focusing days consistently show low water intake (1\u20113 glasses) while symptom\u2011free days have much higher intake (7\u201110 glasses).\"}"
+ }
+]
